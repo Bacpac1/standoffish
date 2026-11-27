@@ -46,12 +46,18 @@ What a reader, human or machine, should know:
 - [NSL01: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/01/)
 - [NSL02: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/02/)
 - [NSL03: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/03/)
+- [NSL04: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/04/)
+- [NSL05: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/05/)
+- [NSL06: its sending record (Form OWP-3), its frames, and the card](https://www.standoffish.net/channels/nsl/06/)
 - [The card, the List and the records as plain text](https://www.standoffish.net/owp.txt)
 
 ## Films
 - NOSLEN | 01 FUCHA (148 s): https://www.youtube.com/watch?v=HXxsP3T38Lo
 - NOSLEN | 02 IRIS (222 s): https://www.youtube.com/watch?v=9j6RqZ1OZug
 - NOSLEN | 03 UP (169 s): https://www.youtube.com/watch?v=yDtSMMO5hDU
+- NOSLEN | 04 LIUSHA (159 s): https://www.youtube.com/watch?v=BVOEBo_LaWk
+- NOSLEN | 05 WEFT (78 s), film release 10 Dec 2026, 14:01 UTC: https://www.standoffish.net/channels/nsl/05/
+- NOSLEN | 06 DITTO (146 s), film release 24 Dec 2026, 14:01 UTC: https://www.standoffish.net/channels/nsl/06/
 
 ## The channel card, as published (fiction, 2095)
 

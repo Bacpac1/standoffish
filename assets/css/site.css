@@ -35,6 +35,13 @@ body { color: var(--ink); }
 .btn--voice:hover { background: #ffd47a; }
 .btn--off { background: rgb(241 243 242 / .12); color: var(--on-dark-soft); }
 .more--voice { color: var(--voice); }
+.film-date { font: 450 14px/1.5 var(--sans); }
+.film-date time { white-space: nowrap; }
+.sx__channel { text-align: center; }
+.sheet-quote { margin-block: clamp(32px, 6vw, 76px); }
+.sheet-quote blockquote { margin: 0; max-width: 32em; font: 480 clamp(20px, 2.6vw, 34px)/1.32 var(--sans); }
+.sheet-quote p { margin: 0; }
+.sheet-quote figcaption { margin-top: 12px; font: 400 13px/1.4 var(--mono); color: var(--soft); }
 
 /* ------------------------------------------------------------------ NOSLEN's bar */
 .pn { position: sticky; top: 0; z-index: 6; background: var(--ground); border-bottom: 1px solid var(--hair); }
